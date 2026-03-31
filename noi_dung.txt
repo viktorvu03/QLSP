@@ -1,0 +1,7 @@
+1. Thiết kế giao diện
+2. Tạo cơ sở dữ liệu
+3. Chức năng FormLoad
+4. Chức năng tìm kiếm
+5. Chức năng thêm mới
+6. Chức năng chỉnh sửa
+7. Chức năng xóa bỏ
